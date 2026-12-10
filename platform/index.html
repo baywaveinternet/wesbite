@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#083252">
+<title>Baywave Master | Platform Preview</title>
+<style>
+:root{--navy:#083252;--navy2:#0b4266;--aqua:#20c7c6;--ink:#183448;--muted:#718394;--bg:#f3f7fa;--line:#e4edf2;--white:#fff;--green:#16866b;--amber:#a86c16}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input{font:inherit}.shell{min-height:100vh;display:grid;grid-template-columns:248px 1fr}.side{background:var(--navy);color:#fff;padding:25px 16px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 27px}.mark{height:38px;width:38px;border-radius:12px;background:linear-gradient(135deg,var(--aqua),#91e8dc);display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:18px}.brand strong{font-size:16px;letter-spacing:.2px}.brand small{display:block;color:#a9c8d8;font-size:11px;margin-top:1px}.group{color:#83aabd;text-transform:uppercase;letter-spacing:1.1px;font-size:10px;font-weight:700;padding:14px 12px 7px}.nav{display:flex;align-items:center;gap:12px;color:#c9dce6;text-decoration:none;padding:11px 12px;border-radius:10px;margin:2px 0;cursor:pointer}.nav:hover,.nav.active{background:#155274;color:#fff}.nav.active{box-shadow:inset 3px 0 var(--aqua)}.ico{width:18px;text-align:center;font-size:16px}.sidefoot{margin-top:auto;border-top:1px solid #27536d;padding:16px 10px 0;color:#a9c8d8;font-size:11px}.main{min-width:0}.top{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.crumb{color:var(--muted);font-size:12px}.profile{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#d9f4f1;color:var(--navy);font-weight:800}.wrap{max-width:1440px;margin:auto;padding:30px 34px 50px}.welcome{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:25px}.eyebrow{color:#178b91;font-weight:700;font-size:11px;letter-spacing:1.2px;text-transform:uppercase}.h1{font-size:27px;letter-spacing:-.7px;margin:5px 0 3px;color:var(--navy)}.sub{color:var(--muted);margin:0}.btn{border:0;border-radius:9px;background:var(--navy);color:#fff;padding:11px 15px;font-weight:650;cursor:pointer}.btn:hover{background:var(--navy2)}.btn.alt{background:#e8f7f6;color:#087d81}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 3px 12px #12384a08}.metric-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.metric-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#e9f8f7;color:#07858a;font-size:17px}.metric{font-size:25px;font-weight:750;letter-spacing:-.6px;margin:13px 0 3px;color:var(--navy)}.delta{font-size:11px;color:var(--muted)}.delta b{color:var(--green)}.sectionrow{display:flex;align-items:center;justify-content:space-between;margin:27px 0 12px}.sectionrow h2{font-size:16px;margin:0;color:var(--navy)}.sectionrow span{font-size:12px;color:var(--muted)}.lower{display:grid;grid-template-columns:1.45fr 1fr;gap:15px}.table{width:100%;border-collapse:collapse;text-align:left}.table th{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:#8a9aa6;font-weight:700;padding:12px 9px;border-bottom:1px solid var(--line)}.table td{padding:14px 9px;border-bottom:1px solid #eef3f6;font-size:12px}.table tr:last-child td{border:0}.muted{color:var(--muted)}.pill{display:inline-block;padding:4px 8px;border-radius:30px;font-size:10px;font-weight:700;background:#fff4df;color:var(--amber)}.pill.paid{background:#e3f6ef;color:var(--green)}.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quick button{border:1px solid var(--line);background:#fff;border-radius:11px;padding:15px;text-align:left;color:var(--ink);cursor:pointer}.quick button:hover{border-color:var(--aqua);background:#f7fdfd}.quick b{display:block;margin-bottom:3px;color:var(--navy)}.quick small{color:var(--muted)}.note{margin-top:17px;border:1px solid #ccefeb;background:#f0fbfa;border-radius:12px;padding:13px 15px;color:#326b70;font-size:12px}.view{display:none}.view.active{display:block}.empty{padding:28px;text-align:center;color:var(--muted)}.search{border:1px solid var(--line);border-radius:8px;padding:9px 11px;width:220px}.mobile-menu{display:none}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.lower{grid-template-columns:1fr}.shell{grid-template-columns:210px 1fr}.wrap{padding:25px 22px}}
+@media(max-width:680px){.shell{display:block}.side{display:none}.top{height:58px;padding:0 17px}.wrap{padding:22px 16px}.grid{gap:10px}.card{padding:14px}.metric{font-size:21px}.welcome{display:block}.welcome .btn{margin-top:14px}.h1{font-size:23px}.mobile-menu{display:inline-block}.top .crumb{display:none}.table th:nth-child(2),.table td:nth-child(2){display:none}.search{width:145px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+  <div class="brand"><div class="mark">B</div><div><strong>BAYWAVE</strong><small>INTERNET · MASTER</small></div></div>
+  <div class="group">Workspace</div>
+  <a class="nav active" data-view="dashboard"><span class="ico">▦</span>Overview</a>
+  <a class="nav" data-view="customers"><span class="ico">♙</span>Customers</a>
+  <a class="nav" data-view="subscriptions"><span class="ico">⌁</span>Subscriptions</a>
+  <div class="group">Finance</div>
+  <a class="nav" data-view="invoices"><span class="ico">▤</span>Invoices</a>
+  <a class="nav" data-view="payments"><span class="ico">↗</span>Payments</a>
+  <a class="nav" data-view="accounting"><span class="ico">▥</span>Accounting</a>
+  <div class="group">Operations</div>
+  <a class="nav" data-view="support"><span class="ico">✉</span>Support</a>
+  <a class="nav" data-view="settings"><span class="ico">⚙</span>Settings</a>
+  <div class="sidefoot">Baywave Internet · South Africa<br>Platform preview · Not connected to live data</div>
+</aside>
+<main class="main">
+<header class="top"><div class="crumb"><span class="mobile-menu">☰ &nbsp;</span>Baywave / <b id="crumb">Overview</b></div><div class="profile"><span class="muted">Master workspace</span><div class="avatar">B</div></div></header>
+<div class="wrap">
+<section class="view active" id="dashboard">
+ <div class="welcome"><div><div class="eyebrow">Business overview</div><h1 class="h1">Good morning, Baywave.</h1><p class="sub">Here's what's happening across your internet business.</p></div><button class="btn" onclick="go('customers')">＋ Add customer</button></div>
+ <div class="grid">
+  <div class="card"><div class="metric-top">Monthly recurring revenue <span class="metric-icon">R</span></div><div class="metric">R 0.00</div><div class="delta">Awaiting customer and package setup</div></div>
+  <div class="card"><div class="metric-top">Active customers <span class="metric-icon">♙</span></div><div class="metric">0</div><div class="delta">Customer records will appear here</div></div>
+  <div class="card"><div class="metric-top">Outstanding invoices <span class="metric-icon">▤</span></div><div class="metric">R 0.00</div><div class="delta">No invoices have been issued</div></div>
+  <div class="card"><div class="metric-top">Payments to verify <span class="metric-icon">↗</span></div><div class="metric">0</div><div class="delta">EFT claims awaiting review</div></div>
+ </div>
+ <div class="sectionrow"><h2>Recent account activity</h2><span>Demo workspace · No live records</span></div>
+ <div class="lower">
+  <div class="card"><div class="sectionrow" style="margin:0 0 8px"><h2>Latest invoices</h2><span>View all →</span></div><table class="table"><thead><tr><th>Invoice</th><th>Customer</th><th>Due date</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td colspan="5" class="empty">No invoices yet. Add a customer and subscription to get started.</td></tr></tbody></table></div>
+  <div class="card"><div class="sectionrow" style="margin:0 0 13px"><h2>Quick actions</h2></div><div class="quick">
+   <button onclick="go('customers')"><b>＋ New customer</b><small>Create a customer profile</small></button>
+   <button onclick="go('subscriptions')"><b>⌁ Add package</b><small>Set up a fibre plan</small></button>
+   <button onclick="go('invoices')"><b>▤ Create invoice</b><small>Prepare monthly billing</small></button>
+   <button onclick="go('payments')"><b>↗ Verify payment</b><small>Review EFT proof</small></button>
+  </div></div>
+ </div>
+ <div class="note"><b>Foundation preview:</b> This workspace currently uses sample empty states. No customer information, invoices, payments or accounting entries are being stored or processed yet.</div>
+</section>
+<section class="view" id="customers"><div class="welcome"><div><div class="eyebrow">Customer management</div><h1 class="h1">Customers</h1><p class="sub">Manage customer details, contact information and service addresses.</p></div><button class="btn" onclick="alert('Customer creation will be enabled when the secure backend is connected.')">＋ Add customer</button></div><div class="card"><div class="sectionrow" style="margin:0 0 10px"><h2>Customer directory</h2><input class="search" placeholder="Search customers" disabled></div><div class="empty">Your customer directory will appear here once the database and secure staff login are connected.</div></div></section>
+<section class="view" id="subscriptions"><div class="welcome"><div><div class="eyebrow">Products & services</div><h1 class="h1">Subscriptions</h1><p class="sub">Manage fibre providers, packages and customer service terms.</p></div><button class="btn" onclick="alert('Package setup will be enabled in the next build phase.')">＋ Add package</button></div><div class="card"><div class="empty">No packages or subscriptions configured yet.</div></div></section>
+<section class="view" id="invoices"><div class="welcome"><div><div class="eyebrow">Accounts receivable</div><h1 class="h1">Invoices</h1><p class="sub">Monthly billing, invoice delivery and customer balances.</p></div><button class="btn" onclick="alert('Invoice issuance requires the accounting backend.')">＋ Create invoice</button></div><div class="card"><div class="empty">Invoices will be generated after customers and monthly subscriptions are configured.</div></div></section>
+<section class="view" id="payments"><div class="welcome"><div><div class="eyebrow">EFT reconciliation</div><h1 class="h1">Payments</h1><p class="sub">Review customer payment claims and reconcile bank receipts.</p></div></div><div class="card"><div class="empty">No payment claims. Uploaded proof of payment will remain pending until an authorised staff member verifies the bank receipt.</div></div></section>
+<section class="view" id="accounting"><div class="welcome"><div><div class="eyebrow">Financial management</div><h1 class="h1">Accounting</h1><p class="sub">Chart of accounts, journals, expenses and financial reporting.</p></div></div><div class="grid"><div class="card"><div class="metric-top">Income</div><div class="metric">R 0.00</div></div><div class="card"><div class="metric-top">Expenses</div><div class="metric">R 0.00</div></div><div class="card"><div class="metric-top">Net result</div><div class="metric">R 0.00</div></div><div class="card"><div class="metric-top">VAT position</div><div class="metric">Not configured</div></div></div><div class="note">Accounting reports are not active. The production ledger will use balanced double-entry journals and accountant-reviewed tax settings.</div></section>
+<section class="view" id="support"><div class="welcome"><div><div class="eyebrow">Customer care</div><h1 class="h1">Support</h1><p class="sub">Track service requests, connectivity reports and customer queries.</p></div></div><div class="card"><div class="empty">Support ticket management will be introduced with the customer portal.</div></div></section>
+<section class="view" id="settings"><div class="welcome"><div><div class="eyebrow">Configuration</div><h1 class="h1">Settings</h1><p class="sub">Business identity, staff roles, invoice numbering and integrations.</p></div></div><div class="card"><div class="empty">Business configuration and secure staff permissions will be set up before production use.</div></div></section>
+</div></main></div>
+<script>
+function go(name){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name));document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('active',n.dataset.view===name));const a=document.querySelector('.nav[data-view="'+name+'"]');document.getElementById('crumb').textContent=a?a.textContent.trim():name;window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.nav').forEach(n=>n.addEventListener('click',()=>go(n.dataset.view)));
+</script>
+</body></html>
