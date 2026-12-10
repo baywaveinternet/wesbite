@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Baywave Master",
+    "slug": "baywave-master",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F3F7FA",
+    "android": {
+      "package": "za.co.baywave.master",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#083252"
+      }
+    }
+  }
+}
